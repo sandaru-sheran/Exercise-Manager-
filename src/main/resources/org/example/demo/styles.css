@@ -1,0 +1,58 @@
+.root {
+    -fx-background-color: #f4f6f9;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.title-label {
+    -fx-text-fill: #2c3e50;
+}
+
+.timer-label {
+    -fx-text-fill: #e74c3c;
+    -fx-background-color: #fdeaea;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #e74c3c;
+    -fx-padding: 5px;
+}
+
+.table-view {
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-border-color: #dcdde1;
+}
+
+.table-view .column-header {
+    -fx-background-color: #ecf0f1;
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+
+.action-btn {
+    -fx-background-color: #3498db;
+}
+
+.action-btn:hover {
+    -fx-background-color: #2980b9;
+}
+
+.danger-btn {
+    -fx-background-color: #e74c3c;
+}
+
+.danger-btn:hover {
+    -fx-background-color: #c0392b;
+}
+
+.choice-box, .text-field {
+    -fx-background-radius: 4px;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 4px;
+}
